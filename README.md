@@ -85,9 +85,9 @@ Bash Variables: <br/>
 Bash Debugging:  <br/>
 
 
- <img width="500" height="500" alt="Image" src="https://github.com/user-attachments/assets/a0329d7f-c2ab-4593-94da-aa4d229450d0" />
+ <img width="550" height="550" alt="Image" src="https://github.com/user-attachments/assets/a0329d7f-c2ab-4593-94da-aa4d229450d0" />
  <br><br>
-<img width="500" height="500" alt="Image" src="https://github.com/user-attachments/assets/acd41e78-ae72-438a-b4c0-61b80efd747d" />
+<img width="550" height="550" alt="Image" src="https://github.com/user-attachments/assets/acd41e78-ae72-438a-b4c0-61b80efd747d" />
  
  **` Tasks Completed `**
  - Open a terminal in Kali Linux.
